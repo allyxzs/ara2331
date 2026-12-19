@@ -1,0 +1,37 @@
+# ARA 2331 — Arquitecto · Estaciones
+
+![Logo](assets/logo.svg)
+
+[English](README.md) · [Português](README.pt-BR.md) · [Español](README.es.md)
+
+Fichas consultables de conocimiento arquitectónico.
+
+## Qué hace
+
+Las estaciones conectan viajes y servicios de transporte.
+
+La circulación clara separa flujos de pasajeros de zonas de espera.
+
+## Capturas y demostración
+
+<!-- real-demo -->
+
+Las capturas reales se generan en el [flujo de pruebas](https://github.com/allyxzs/ara2331/actions).
+
+## Ejecutar localmente
+
+Abre index.html en un navegador moderno. No requiere compilación, cuenta ni clave API.
+
+## Privacidad y límites
+
+Contenido educativo curado, no es un LLM ni mapa en vivo. Idioma y notas quedan en el navegador cuando se admite. Ilustrativo, no sustituye evaluación profesional de ingeniería, accesibilidad o planificación.
+
+## Pruebas
+
+```sh
+pip install playwright pillow
+python -m playwright install chromium
+python test.py
+```
+
+ARA 23xx · allyxzs
